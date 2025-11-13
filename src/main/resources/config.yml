@@ -1,0 +1,63 @@
+#
+# Для работы плагина нужен LuckPerms
+#
+
+# вводя эти команды, срабатывает задержка
+commands:
+  - 'spawn'
+  - 'rtp'
+  - 'tpa'
+  - 'home'
+  - 'warp'
+# настройка задержок для групп LuckPerms
+groups:
+  #группа: секунды
+  default: 7
+  baron: 6
+  strazh: 6
+  hero: 6
+  aspid: 6
+  squid: 5
+  glava: 4
+  elita: 4
+  titan: 3
+  princ: 3
+  knyaz: 2
+  gercog: 0
+  youtube: 2
+  moderator: 1
+  glmoderator: 1
+  admin: 0
+  gladmin: 0
+
+bossbar:
+  title: '#01fc7fТелепортация через: &x&f&b&a&9&0&1%time% сек.'
+  style: SOLID  # SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+
+# звук при телепорте
+sound:
+  type: ENTITY_ENDERMAN_TELEPORT
+  volume: 1.0
+  pitch: 1.0
+
+# эффект после телепорта
+effect:
+  enable: true
+  type: BLINDNESS
+  duration: 2
+  amplifier: 1
+
+button:
+  space: "         "
+  text: '&4[Отменить телепорт]'
+  hover: '&fНажмите, чтобы отменить'
+
+messages:
+  damage-cancel: "&x&f&f&0&0&0&0[✘] &fВы получили &x&f&b&a&9&0&1урон&f, телепортация &x&f&b&a&9&0&1отменена&f!"
+  cancel-cooldown: '&x&f&f&0&0&0&0[✘] &fТелепортация &x&f&b&a&9&0&1отменена&f!'
+  no-cooldown: '&x&f&f&0&0&0&0[✘] &fУ Вас нет активных телепортаций'
+  active-cooldown: '&x&f&f&0&0&0&0[✘] &fВы уже телепортируетесь'
+  cancel:
+    - '&x&f&a&7&f&0&0[⚝] &x&f&b&f&a&e&3Телепортация через #32fb32%time% сек'
+    - '&x&f&a&7&f&0&0[⚝] &x&f&b&f&a&e&3Не получайте &x&f&b&a&9&0&1урон &x&f&b&f&a&e&3от игроков!'
+    - '{button}'

@@ -1,0 +1,8 @@
+name: FunBossbar
+version: '${project.version}'
+main: ru.chizesky.funbossbar.Main
+api-version: '1.16'
+depend: [LuckPerms]
+
+commands:
+  tpcancel:
