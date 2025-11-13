@@ -6,6 +6,7 @@ import org.bukkit.boss.BossBar;
 import org.bukkit.entity.Player;
 import ru.chizesky.funbossbar.Main;
 import ru.chizesky.funbossbar.utils.color;
+import ru.chizesky.funbossbar.utils.time;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -19,7 +20,7 @@ public class barmanager {
         removebar(player);
 
         cfgmanager cfg = Main.getinstance().getconfigmanager();
-        String title = cfg.getbosstitle().replace("%time%", String.valueOf(maxtime));
+        String title = cfg.getbosstitle().replace("%time%", time.formattime(maxtime));
 
         BossBar bar = Bukkit.createBossBar(
                 color.translate(title),
@@ -38,7 +39,7 @@ public class barmanager {
         if (bar == null) return;
 
         cfgmanager cfg = Main.getinstance().getconfigmanager();
-        String title = cfg.getbosstitle().replace("%time%", String.valueOf(remainingseconds));
+        String title = cfg.getbosstitle().replace("%time%", time.formattime(remainingseconds));
         bar.setTitle(color.translate(title));
 
         double progress = (double) remainingticks / (double) maxticks;

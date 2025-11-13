@@ -31,7 +31,7 @@ groups:
   gladmin: 0
 
 bossbar:
-  title: '#01fc7fТелепортация через: &x&f&b&a&9&0&1%time% сек.'
+  title: '#01fc7fТелепортация через: &x&f&b&a&9&0&1%time%'
   style: SOLID  # SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
 
 # звук при телепорте
